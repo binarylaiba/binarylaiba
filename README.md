@@ -11,11 +11,12 @@
 <!-- SECTION: ABOUT & OVERVIEW                                         -->
 <!-- Professional highlights, current learning roadmap, and contact    -->
 <!-- ================================================================= -->
-- 🌱 I'm currently learning **Python, Artificial Intelligence (AI), and Data Science**
-- 🤝 I'm looking to collaborate on **practical AI projects and real-world agentic applications**
-- 💬 Ask me about **AI/ML workflows, React, Node.js fundamentals, and LLM applications**
-- 📫 How to reach me: **[laibaflora78@gmail.com](mailto:laibaflora78@gmail.com)**
-- ⚡ Fun fact: **Anime, games, random hyperfixations, late-night thoughts, and a little too much curiosity… basically my personality in one sentence.**
+- 🌱 **Currently exploring:** Python, Machine Learning, Generative AI, and the fascinating world of Agentic AI.
+- 🧠 **Building:** AI agents, LLM-powered applications, intelligent workflows, and practical solutions to real-world problems.
+- 🤝 **Open to:** Collaborating on innovative AI/ML projects, agentic applications, and open-source experiments.
+- 💬 **Let's talk about:** AI/ML workflows, LLM applications, RAG, AI agents, React, and Node.js.
+- 📫 **Reach me at:** [laibaflora78@gmail.com](mailto:laibaflora78@gmail.com)
+- ⚡ **Beyond the code:** Anime marathons, gaming quests, random hyperfixations, 2 AM curiosity spirals, and an endless supply of "what if we build this?" ideas.
 
 
 <hr>
