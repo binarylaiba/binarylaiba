@@ -134,23 +134,7 @@
   <!-- JavaScript -->
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer">
     <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="50" height="50" />
-  </a>
-  <!-- TypeScript -->
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noopener noreferrer">
-    <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" width="50" height="50" />
-  </a>
-  <!-- React.js -->
-  <a href="https://react.dev/" target="_blank" rel="noopener noreferrer">
-    <img src="https://skillicons.dev/icons?i=react" alt="React" width="50" height="50" />
-  </a>
-  <!-- Node.js -->
-  <a href="https://nodejs.org/" target="_blank" rel="noopener noreferrer">
-    <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" width="50" height="50" />
-  </a>
-  <!-- Express.js -->
-  <a href="https://expressjs.com/" target="_blank" rel="noopener noreferrer">
-    <img src="https://skillicons.dev/icons?i=express" alt="Express.js" width="50" height="50" />
-  </a>
+
   <!-- FastAPI -->
   <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noopener noreferrer">
     <img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" width="50" height="50" />
