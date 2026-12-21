@@ -131,22 +131,22 @@
   <a href="https://isocpp.org/" target="_blank" rel="noopener noreferrer">
     <img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="50" height="50" />
   </a>
-  <!-- JavaScript -->
+  <!-- <!-- JavaScript -->
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer">
-    <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="50" height="50" />
+    <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="50" height="50" /> -->
 
   <!-- FastAPI -->
   <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noopener noreferrer">
     <img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" width="50" height="50" />
   </a>
-  <!-- Tailwind CSS -->
+  <!-- <!-- Tailwind CSS -->
   <a href="https://tailwindcss.com/" target="_blank" rel="noopener noreferrer">
     <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" width="50" height="50" />
-  </a>
-  <!-- PostgreSQL -->
+  </a> -->
+  <!-- <!-- PostgreSQL -->
   <a href="https://www.postgresql.org/" target="_blank" rel="noopener noreferrer">
     <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="50" height="50" />
-  </a>
+  </a> -->
   <!-- MongoDB -->
   <a href="https://www.mongodb.com/" target="_blank" rel="noopener noreferrer">
     <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" width="50" height="50" />
